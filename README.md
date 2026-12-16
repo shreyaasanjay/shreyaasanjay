@@ -16,7 +16,7 @@ Email: ss4457@cornell.edu
 <p align="left">
 <img
     src="https://raw.githubusercontent.com/shreyaasanjay/shreyaasanjay/main/koi/koi.gif"
-    width="280"
+    width="380"
     alt="My GitHub Koi"
   />
 <!--
