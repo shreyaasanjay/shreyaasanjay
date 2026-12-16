@@ -25,7 +25,7 @@ Email: ss4457@cornell.edu
     width="235"
     alt="Pink water lily"
   />
-  
+  -->
   &nbsp;&nbsp;&nbsp;
    <img
     src="https://raw.githubusercontent.com/shreyaasanjay/shreyaasanjay/main/pixel-willow-tree-png.webp"
@@ -33,7 +33,7 @@ Email: ss4457@cornell.edu
     alt="Pixel willow tree"
   />
 </p>
--->
+
 
 
 <!--This is $\color{blue}{\text{red text}}$ inside a sentence.-->
