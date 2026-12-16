@@ -19,7 +19,7 @@ Email: ss4457@cornell.edu
     width="280"
     alt="My GitHub Koi"
   />
-
+<!--
    <img
     src="https://raw.githubusercontent.com/shreyaasanjay/shreyaasanjay/main/pink-water-lily-pond-flower-botanical-plants-with-leaves-and-water-pixel-bit-retro-game-styled-illustration-drawing-isolated-on-white-background-nymphaeaceae-rhizomatous-aquatic-herbs-free-ve.jpg"
     width="235"
@@ -33,7 +33,7 @@ Email: ss4457@cornell.edu
     alt="Pixel willow tree"
   />
 </p>
-
+-->
 
 
 <!--This is $\color{blue}{\text{red text}}$ inside a sentence.-->
