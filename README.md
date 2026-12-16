@@ -1,7 +1,7 @@
 
 <p align="left">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=5000&repeat=false&weight=600&color=1F4E79&center=false&vCenter=true&width=500&lines=%F0%9F%91%8B+Hi!+I%27m+Shreyaa,+welcome+to+my+github!"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=5000&repeat=false&weight=600&color=1F4E39&center=false&vCenter=true&width=500&lines=%F0%9F%91%8B+Hi!+I%27m+Shreyaa,+welcome+to+my+github!"
   />
 </p>
 <!--
@@ -29,7 +29,7 @@ Email: ss4457@cornell.edu
   &nbsp;&nbsp;&nbsp;
    <img
     src="https://raw.githubusercontent.com/shreyaasanjay/shreyaasanjay/main/pixel-willow-tree-png.webp"
-    width="200"
+    width="300"
     alt="Pixel willow tree"
   />
 </p>
