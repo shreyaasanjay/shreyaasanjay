@@ -6,7 +6,7 @@
 </p>
 -->
 <h2 align="left" style="color: #1F4E39;" width=500>
-  <strong>👋 Hi, I'm Shreyaa!</strong>
+  <strong>👋 Hi! I'm Shreyaa, welcome to my github!</strong>
 </h2> 
 
 Website: [shreyaasanjay-portfolio.vercel.app/](https://shreyaasanjay-portfolio.vercel.app)
