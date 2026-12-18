@@ -1,13 +1,13 @@
 
-<p align="left">
+<!-- <p align="left">
   <img
     src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=5000&repeat=false&weight=600&color=1F4E39&center=false&vCenter=true&width=500&lines=%F0%9F%91%8B+Hi!+I%27m+Shreyaa,+welcome+to+my+github!"
   />
 </p>
-<!--
-<p align="left">
-  <strong>💙 welcome to my github 💙</strong>
-</p> --!>
+-->
+<h2 align="left" style="color: #1F4E39;" width=500>
+  <strong>👋 Hi, I'm Shreyaa!</strong>
+</h2> 
 
 Website: [shreyaasanjay-portfolio.vercel.app/](https://shreyaasanjay-portfolio.vercel.app)
 Linkedin: [www.linkedin.com/in/shreyaa-sanjay](https://www.linkedin.com/in/shreyaa-sanjay-3166b2275)
